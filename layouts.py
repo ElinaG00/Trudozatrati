@@ -2,6 +2,7 @@
 import streamlit as st
 from callbacks import *
 from datetime import date
+from utils.data_loader import df, df2
 
 def show_filters():
     """Отображение фильтров в боковой панели"""
